@@ -1,0 +1,19 @@
+{
+  "name": "sod-learn",
+  "version": "1.0.0",
+  "description": "SOD School of Design Learning Platform - Vue.js",
+  "scripts": {
+    "dev": "vite --port 4567",
+    "build": "vite build",
+    "preview": "vite preview --port 4567"
+  },
+  "dependencies": {
+    "vue": "^3.4.0",
+    "vue-router": "^4.3.0",
+    "pinia": "^2.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "vite": "^5.0.0"
+  }
+}
